@@ -27,6 +27,9 @@
 ;; Start frame number map from 1
 (setf *frame-number-map* "123456789abcdefghijklmnopqrstuvwxyz")
 
+;; Match input completions on any part of a candidate, not only its start
+(setf *input-refine-candidates-fn* #'input-refine-fuzzy)
+
 (defvar *my-cache-dir-path* (merge-pathnames ".cache/" *data-dir*)
   "Config cache directory path")
 
