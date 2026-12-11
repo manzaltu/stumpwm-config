@@ -200,7 +200,7 @@
          (window-class (when current-window (stumpwm:window-class current-window))))
     (if (string= window-class "Emacs")
         '(:empty :unfocused)
-        '(:empty :focued))))
+        '(:empty :focused))))
 
 (setf *new-window-preferred-frame* #'my-new-window-preferred-frame)
 
