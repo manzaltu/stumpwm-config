@@ -20,7 +20,8 @@
       *input-window-gravity* :center
       *window-border-style* :thin
       *mouse-focus-policy* :click
-      *suppress-frame-indicator* t)
+      *suppress-frame-indicator* t
+      *deny-raise-request* t)
 
 (setf *window-format* "%m%n%s%50c")
 
