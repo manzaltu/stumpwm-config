@@ -21,7 +21,8 @@
       *window-border-style* :thin
       *mouse-focus-policy* :click
       *suppress-frame-indicator* t
-      *deny-raise-request* t)
+      *deny-raise-request* t
+      *honor-window-moves* nil)
 
 (setf *window-format* "%m%n%s%50c")
 
